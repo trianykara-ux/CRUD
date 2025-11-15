@@ -1,0 +1,7 @@
+# File: PJ/public/.htaccess
+RewriteEngine On
+# Jika request BUKAN file atau direktori yang ada,
+# arahkan semua traffic ke index.php
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{REQUEST_FILENAME} !-d
+RewriteRule ^(.*)$ index.php [L,QSA]
